@@ -1,0 +1,16 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>轻量清理</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Sat, 19 Dec 2026 18:58:51 +0800</pubDate>
+            <link>https://github.com/qlmac/QLCleaner</link>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://github.com/qlmac/QLCleaner/releases/download/v1.0.0-1/QLCleaner-1.0.0-1-Universal.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/qlmac/QLCleaner/releases/download/v1.0.0-1/QLCleaner-1.0.0-1-Universal.zip" length="13571960" type="application/octet-stream" sparkle:edSignature="guC3op3zkS5ik+++WJGMzUSll3vxQVSeSsSOTsIRk/geUPyxws5iAzuZlabV+xk8F39yS60lf1Q//ZzmcX3mAg=="/>
+        </item>
+    </channel>
+</rss>
